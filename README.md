@@ -3,9 +3,9 @@
 An interactive dashboard of bookings at one city hotel and one resort hotel in Portugal
 (arrivals from July 2015 to August 2017). It shows who books, what they pay and who cancels.
 
-**Student:** TODO name, SAP ID, section | **Course:** Exploratory Data Analysis | **Instructor:** Ali Hassan Sherazi
+**Student:** Abdul Naafay, BSES, 4th semester, Section B | **Course:** Exploratory Data Analysis | **Instructor:** Ali Hassan Sherazi
 
-**Live dashboard:** TODO paste your Streamlit link
+**Live dashboard:** https://abdul-naafay.streamlit.app
 
 ## Dataset
 - File: `data/hotels.csv` (119,390 rows, 32 columns)

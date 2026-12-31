@@ -9,6 +9,7 @@ from charts import nice
 
 # ---------------- SETTINGS: change these for your own dataset ----------------
 TITLE = "Hotel Bookings Dashboard"
+AUTHOR = "By Abdul Naafay, BSES Section B"
 DESCRIPTION = ("Bookings at one city hotel and one resort hotel in Portugal, July 2015 to August 2017. "
                "See who books, what they pay and who cancels. The sidebar filters update every chart.")
 # Write your own findings here, one per line in quotes. They appear under the KPI cards.
@@ -105,6 +106,7 @@ data = filters.apply_filters(df, date_col, date_range, cat_col, cat_value, multi
 
 # ---------------- HEADER AND KPI CARDS ----------------
 st.title(TITLE)
+st.caption(AUTHOR)
 st.write(DESCRIPTION)
 if data.empty:
     st.warning("No records match these filters. Change a filter or press Reset.")
